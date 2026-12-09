@@ -8,4 +8,4 @@ title_align = "left"
 
 +++
 
-Literacy plays a crucial role in a family’s health and ability to thrive. Our certification program is designed to help practitioners learn and apply the key components of family literacy in order to increase the literacy skills and wellbeing of the families they support.
+Literacy plays a crucial role in a family’s health and ability to thrive. Our training is designed to help practitioners learn and apply the key components of family literacy in order to increase the literacy skills and wellbeing of the families they support. 
